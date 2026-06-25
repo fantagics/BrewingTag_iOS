@@ -1,5 +1,6 @@
 # Open Source Licenses
 
+This service uses the open-source libraries listed below and complies with their respective license terms.
 이 서비스는 아래의 오픈소스 라이브러리를 사용하고 있으며, 각 라이브러리의 라이선스 규정을 준수합니다.
 
 ---
